@@ -62,3 +62,4 @@ Set the low and high band link to zero on day one and keep it there until you ca
 Plugin Alliance Vertigo Vsc 2 is developed by Vertex Mastering Software and distributed by Plugin Alliance. Plugin Alliance and Vertigo are trademarks of their respective owners. This page is an independent write up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:131246e1fe -->
+
